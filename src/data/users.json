@@ -1,0 +1,27 @@
+[
+  {
+    "id": "user-001",
+    "name": "Avery Tan",
+    "initialDepositSgdCents": "500000"
+  },
+  {
+    "id": "user-002",
+    "name": "Jamie Lim",
+    "initialDepositSgdCents": "625000"
+  },
+  {
+    "id": "user-003",
+    "name": "Morgan Lee",
+    "initialDepositSgdCents": "750000"
+  },
+  {
+    "id": "user-004",
+    "name": "Riley Ng",
+    "initialDepositSgdCents": "875000"
+  },
+  {
+    "id": "user-005",
+    "name": "Casey Koh",
+    "initialDepositSgdCents": "1000000"
+  }
+]

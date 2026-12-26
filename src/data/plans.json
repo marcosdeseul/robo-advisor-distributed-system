@@ -1,0 +1,87 @@
+{
+  "templates": [
+    {
+      "id": "northstar",
+      "name": "Northstar Growth",
+      "weights": {
+        "NRTH": 50,
+        "TIDE": 30,
+        "CEDR": 20
+      }
+    },
+    {
+      "id": "balanced",
+      "name": "Balanced Mix",
+      "weights": {
+        "NRTH": 35,
+        "TIDE": 35,
+        "CEDR": 30
+      }
+    },
+    {
+      "id": "cedar",
+      "name": "Cedar Tilt",
+      "weights": {
+        "NRTH": 25,
+        "TIDE": 25,
+        "CEDR": 50
+      }
+    }
+  ],
+  "instances": [
+    {
+      "id": "plan-001",
+      "userId": "user-001",
+      "templateId": "northstar",
+      "initialAllocationSgdCents": "166668"
+    },
+    {
+      "id": "plan-002",
+      "userId": "user-001",
+      "templateId": "balanced",
+      "initialAllocationSgdCents": "166666"
+    },
+    {
+      "id": "plan-003",
+      "userId": "user-001",
+      "templateId": "cedar",
+      "initialAllocationSgdCents": "166666"
+    },
+    {
+      "id": "plan-004",
+      "userId": "user-002",
+      "templateId": "balanced",
+      "initialAllocationSgdCents": "625000"
+    },
+    {
+      "id": "plan-005",
+      "userId": "user-003",
+      "templateId": "cedar",
+      "initialAllocationSgdCents": "375000"
+    },
+    {
+      "id": "plan-006",
+      "userId": "user-003",
+      "templateId": "balanced",
+      "initialAllocationSgdCents": "375000"
+    },
+    {
+      "id": "plan-007",
+      "userId": "user-004",
+      "templateId": "northstar",
+      "initialAllocationSgdCents": "437500"
+    },
+    {
+      "id": "plan-008",
+      "userId": "user-004",
+      "templateId": "balanced",
+      "initialAllocationSgdCents": "437500"
+    },
+    {
+      "id": "plan-009",
+      "userId": "user-005",
+      "templateId": "northstar",
+      "initialAllocationSgdCents": "1000000"
+    }
+  ]
+}
